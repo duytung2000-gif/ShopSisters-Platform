@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-surface": "#2f2f3c",
+              "on-primary-container": "#7a93e7",
+              "primary": "#00164b",
+              "on-secondary-fixed-variant": "#554600",
+              "surface-container": "#eeecfd",
+              "secondary-container": "#fdd403",
+              "surface-dim": "#dad8e9",
+              "on-primary": "#ffffff",
+              "outline-variant": "#c5c6d3",
+              "surface-variant": "#e3e1f2",
+              "secondary-fixed-dim": "#eac300",
+              "on-tertiary-fixed-variant": "#454653",
+              "on-primary-fixed-variant": "#254190",
+              "on-error-container": "#93000a",
+              "on-error": "#ffffff",
+              "outline": "#757682",
+              "secondary": "#705d00",
+              "surface": "#fbf8ff",
+              "tertiary-container": "#2e2e3b",
+              "tertiary": "#191925",
+              "on-secondary-fixed": "#221b00",
+              "on-primary-fixed": "#00174d",
+              "background": "#fbf8ff",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "surface-container-low": "#f5f2ff",
+              "surface-bright": "#fbf8ff",
+              "tertiary-fixed-dim": "#c6c5d5",
+              "on-surface-variant": "#444651",
+              "primary-fixed-dim": "#b5c4ff",
+              "on-tertiary-fixed": "#1a1b27",
+              "tertiary-fixed": "#e3e1f2",
+              "surface-container-lowest": "#ffffff",
+              "on-background": "#1a1b27",
+              "inverse-primary": "#b5c4ff",
+              "surface-tint": "#3f5aaa",
+              "on-secondary-container": "#6f5c00",
+              "inverse-on-surface": "#f1efff",
+              "on-surface": "#1a1b27",
+              "surface-container-high": "#e8e6f8",
+              "primary-fixed": "#dbe1ff",
+              "primary-container": "#002878",
+              "error-container": "#ffdad6",
+              "surface-container-highest": "#e3e1f2",
+              "secondary-fixed": "#ffe172",
+              "on-tertiary-container": "#9695a5",
+              "error": "#ba1a1a"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-depth-surface-variant {
+            background-color: rgba(251, 248, 255, 0.8);
+        }
+        .glassmorphism-blur-10px {
+            backdrop-filter: blur(10px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fbf8ff]/80 backdrop-blur-xl shadow-sm">
+<div class="flex items-center justify-between px-6 py-4 max-w-full mx-auto">
+<button class="p-2 hover:bg-[#e3e1f2]/50 transition-colors duration-300 ease-in-out hover:scale-105 rounded-full">
+<span class="material-symbols-outlined text-[#00164b]" data-icon="menu">menu</span>
+</button>
+<h1 class="text-2xl font-['Plus_Jakarta_Sans'] font-bold tracking-tighter text-[#00164b]">SHOP SISTERS</h1>
+<button class="p-2 hover:bg-[#e3e1f2]/50 transition-colors duration-300 ease-in-out hover:scale-105 rounded-full">
+<span class="material-symbols-outlined text-[#00164b]" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+<!-- Desktop Nav Placeholder (Hidden on Mobile) -->
+<nav class="hidden md:flex justify-center gap-8 pb-4">
+<a class="text-[#444651] hover:text-[#00164b] font-medium transition-colors" href="#">Trang chủ</a>
+<a class="text-[#444651] hover:text-[#002878] transition-colors duration-300" href="brands.html">Thương hiệu</a>
+<a class="text-[#444651] hover:text-[#00164b] font-medium transition-colors" href="#">Khuyến mãi</a>
+<a class="text-[#444651] hover:text-[#00164b] font-medium transition-colors" href="#">Tài khoản</a>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Banner -->
+<section class="relative h-[530px] flex items-center overflow-hidden bg-primary-container">
+<img alt="Premium Brand Showcase" class="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-overlay" data-alt="luxury cosmetics and skincare products elegantly arranged on a marble surface with soft atmospheric studio lighting and deep blue shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdhaVuZaM4Whu_QSSEVemNuNxFUnZjqehic-SqNpJ_qL6dM44d_MFor7GuDgS5NO_rJ5AIBCtKV8iwxw3aFoX1No_1acOmgOBJdI5C8V8I_8mu7-ORvlCpVJsSRSG6qoXMjUQtXT93JRKXloaXsx7kqb3R7MdksjCZk-UrC26MYvdM7b90XIMAAH6tOZiI0Z48W-mHJwFrpVJYqB6dHhifO1BE0oXePWBNJ65Cvbeb3GoNVF9CWvlFAL-ajvinPFZznL7zg4fQkw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="relative z-10 px-8 max-w-2xl">
+<span class="text-secondary-container font-headline font-bold tracking-widest text-xs uppercase mb-4 block">The Elite Collection</span>
+<h2 class="text-white font-headline text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+                    Nơi hội tụ những giá trị nguyên bản
+                </h2>
+<div class="h-1 w-24 bg-secondary-container"></div>
+</div>
+</section>
+<!-- Brand Grid Section -->
+<div class="max-w-7xl mx-auto px-6 py-16 space-y-24">
+<!-- Category: Chăm sóc da -->
+<section>
+<div class="flex items-center gap-4 mb-12">
+<h3 class="font-headline text-2xl font-bold text-primary">Chăm sóc da</h3>
+<div class="flex-grow h-px bg-surface-variant"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Brand Card: Eucerin -->
+<div class="group bg-surface-container-lowest p-8 rounded-xl transition-all duration-300 hover:shadow-xl border border-transparent hover:border-surface-variant">
+<div class="h-20 flex items-center justify-start mb-6">
+<span class="font-headline text-2xl font-extrabold text-primary opacity-40 group-hover:opacity-100 transition-opacity">EUCERIN</span>
+</div>
+<h4 class="font-headline text-xl font-bold text-primary mb-3">Khoa học cho làn da</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm">Hơn 100 năm kinh nghiệm trong lĩnh vực dược mỹ phẩm, mang lại các giải pháp điều trị chuyên sâu cho mọi vấn đề da.</p>
+</div>
+<!-- Brand Card: Neutrogena -->
+<div class="group bg-surface-container-lowest p-8 rounded-xl transition-all duration-300 hover:shadow-xl border border-transparent hover:border-surface-variant">
+<div class="h-20 flex items-center justify-start mb-6">
+<span class="font-headline text-2xl font-extrabold text-primary opacity-40 group-hover:opacity-100 transition-opacity uppercase tracking-tighter">Neutrogena</span>
+</div>
+<h4 class="font-headline text-xl font-bold text-primary mb-3">Được bác sĩ khuyên dùng</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm">Thương hiệu hàng đầu Hoa Kỳ với các dòng sản phẩm cấp ẩm Hydro Boost và bảo vệ da tối ưu.</p>
+</div>
+<!-- Brand Card: La Roche-Posay -->
+<div class="group bg-surface-container-lowest p-8 rounded-xl transition-all duration-300 hover:shadow-xl border border-transparent hover:border-surface-variant">
+<div class="h-20 flex items-center justify-start mb-6">
+<span class="font-headline text-2xl font-extrabold text-primary opacity-40 group-hover:opacity-100 transition-opacity">LA ROCHE-POSAY</span>
+</div>
+<h4 class="font-headline text-xl font-bold text-primary mb-3">Cuộc sống tốt đẹp hơn cho da nhạy cảm</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm">Sử dụng nguồn nước khoáng nóng quý giá, sản phẩm an toàn tuyệt đối cho làn da nhạy cảm nhất.</p>
+</div>
+</div>
+</section>
+<!-- Category: Sức khỏe -->
+<section>
+<div class="flex items-center gap-4 mb-12">
+<h3 class="font-headline text-2xl font-bold text-primary">Sức khỏe</h3>
+<div class="flex-grow h-px bg-surface-variant"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Brand Card: A'kin -->
+<div class="group bg-surface-container-low p-10 rounded-2xl flex flex-col md:flex-row gap-8 items-center border border-transparent hover:border-secondary-container/20">
+<div class="w-full md:w-1/3 flex justify-center">
+<span class="font-headline text-3xl font-black text-primary/30">A'KIN</span>
+</div>
+<div class="w-full md:w-2/3">
+<h4 class="font-headline text-xl font-bold text-primary mb-3">Thuần khiết từ thiên nhiên</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm">Sứ mệnh mang đến vẻ đẹp bền vững từ các thành phần hữu cơ tinh khiết từ nước Úc.</p>
+</div>
+</div>
+<!-- Brand Card: Alnatura -->
+<div class="group bg-surface-container-low p-10 rounded-2xl flex flex-col md:flex-row gap-8 items-center border border-transparent hover:border-secondary-container/20">
+<div class="w-full md:w-1/3 flex justify-center">
+<span class="font-headline text-3xl font-black text-primary/30 uppercase tracking-widest">Alnatura</span>
+</div>
+<div class="w-full md:w-2/3">
+<h4 class="font-headline text-xl font-bold text-primary mb-3">Tốt cho con người và Trái đất</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm">Thương hiệu thực phẩm hữu cơ hàng đầu nước Đức với tiêu chuẩn sinh học nghiêm ngặt.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Mỹ phẩm -->
+<section class="bg-primary p-12 rounded-[2rem] text-white">
+<div class="flex items-center gap-4 mb-12">
+<h3 class="font-headline text-2xl font-bold text-secondary-container">Mỹ phẩm</h3>
+<div class="flex-grow h-px bg-white/10"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Brand Card: Sulwhasoo -->
+<div class="space-y-6">
+<div class="h-16 flex items-center">
+<span class="font-headline text-3xl font-light tracking-widest text-secondary-container">Sulwhasoo</span>
+</div>
+<h4 class="font-headline text-2xl font-semibold">Triết lý của sự cân bằng</h4>
+<p class="text-white/70 text-sm leading-loose">Kết hợp tinh hoa nhân sâm và thảo dược Hàn Quốc để khơi dậy vẻ đẹp vượt thời gian từ bên trong.</p>
+<a class="inline-block text-secondary-container font-bold text-xs uppercase tracking-widest border-b border-secondary-container/40 pb-1 hover:border-secondary-container transition-all" href="#">Xem bộ sưu tập</a>
+</div>
+<!-- Brand Card: Estée Lauder -->
+<div class="space-y-6">
+<div class="h-16 flex items-center">
+<span class="font-headline text-3xl font-bold tracking-tighter text-secondary-container">ESTÉE LAUDER</span>
+</div>
+<h4 class="font-headline text-2xl font-semibold">Định nghĩa lại sự sang trọng</h4>
+<p class="text-white/70 text-sm leading-loose">Biểu tượng của vẻ đẹp quý phái toàn cầu với những sản phẩm đột phá về chống lão hóa và trang điểm cao cấp.</p>
+<a class="inline-block text-secondary-container font-bold text-xs uppercase tracking-widest border-b border-secondary-container/40 pb-1 hover:border-secondary-container transition-all" href="#">Xem bộ sưu tập</a>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[2rem] mt-20 bg-[#e3e1f2] dark:bg-[#1a1b27]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-7xl mx-auto font-['Inter'] text-sm leading-relaxed">
+<div class="col-span-1 md:col-span-2">
+<span class="text-xl font-bold text-[#00164b] dark:text-white mb-4 block">SHOP SISTERS</span>
+<p class="text-[#444651] max-w-sm mb-6">Trải nghiệm mua sắm dược mỹ phẩm cao cấp với sự tư vấn tận tâm từ các chuyên gia.</p>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-sm" data-icon="public">public</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-sm" data-icon="alternate_email">alternate_email</span>
+</div>
+</div>
+</div>
+<div>
+<h5 class="font-bold text-[#00164b] mb-6">Danh mục</h5>
+<ul class="space-y-4">
+<li><a class="text-[#444651] hover:underline decoration-[#fdd403] underline-offset-4 transition-all" href="#">Chăm sóc da</a></li>
+<li><a class="text-[#444651] hover:underline decoration-[#fdd403] underline-offset-4 transition-all" href="#">Sức khỏe</a></li>
+<li><a class="text-[#444651] hover:underline decoration-[#fdd403] underline-offset-4 transition-all" href="#">Mỹ phẩm</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-[#00164b] mb-6">Hỗ trợ</h5>
+<ul class="space-y-4">
+<li><a class="text-[#444651] hover:underline decoration-[#fdd403] underline-offset-4 transition-all" href="#">Điều khoản</a></li>
+<li><a class="text-[#444651] hover:underline decoration-[#fdd403] underline-offset-4 transition-all" href="#">Liên hệ</a></li>
+</ul>
+</div>
+</div>
+<div class="bg-primary py-4 text-center">
+<p class="text-[10px] text-white/60 tracking-widest uppercase">© 2024 SHOP SISTERS. The Digital Curator. All Rights Reserved.</p>
+</div>
+</footer>
+<!-- BottomNavBar (Chatbot FAB) -->
+<div class="fixed bottom-8 right-8 z-[100] flex flex-col space-y-4">
+<!-- AI Chat Bot -->
+<button class="bg-[#fdd403] text-[#00164b] p-5 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-transform duration-300 flex items-center justify-center group relative">
+<span class="material-symbols-outlined text-3xl" data-icon="smart_toy" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+<span class="absolute right-full mr-4 bg-white px-4 py-2 rounded-lg text-xs font-bold text-primary shadow-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">Hỏi AI Tư Vấn</span>
+</button>
+<!-- Bilingual Toggle -->
+<button class="bg-white/70 backdrop-blur-md text-[#00164b] p-4 rounded-full shadow-xl hover:scale-110 active:scale-95 border border-[#00164b]/10 transition-transform duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="translate">translate</span>
+</button>
+</div>
+</body></html>

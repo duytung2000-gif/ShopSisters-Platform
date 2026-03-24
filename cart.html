@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Giỏ hàng - SHOP SISTERS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-low": "#f5f2ff",
+              "on-error": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed-variant": "#454653",
+              "secondary-container": "#fdd403",
+              "primary-container": "#002878",
+              "on-primary-fixed": "#00174d",
+              "primary-fixed": "#dbe1ff",
+              "surface": "#fbf8ff",
+              "surface-bright": "#fbf8ff",
+              "surface-container-highest": "#e3e1f2",
+              "surface-tint": "#3f5aaa",
+              "on-secondary": "#ffffff",
+              "on-secondary-fixed-variant": "#554600",
+              "error": "#ba1a1a",
+              "on-tertiary-container": "#9695a5",
+              "tertiary-fixed": "#e3e1f2",
+              "secondary-fixed": "#ffe172",
+              "surface-dim": "#dad8e9",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed-dim": "#c6c5d5",
+              "error-container": "#ffdad6",
+              "inverse-primary": "#b5c4ff",
+              "surface-variant": "#e3e1f2",
+              "on-surface-variant": "#444651",
+              "on-background": "#1a1b27",
+              "tertiary": "#191925",
+              "on-primary-fixed-variant": "#254190",
+              "inverse-surface": "#2f2f3c",
+              "on-primary-container": "#7a93e7",
+              "secondary": "#705d00",
+              "tertiary-container": "#2e2e3b",
+              "surface-container": "#eeecfd",
+              "background": "#fbf8ff",
+              "surface-container-high": "#e8e6f8",
+              "inverse-on-surface": "#f1efff",
+              "on-secondary-fixed": "#221b00",
+              "outline-variant": "#c5c6d3",
+              "on-tertiary-fixed": "#1a1b27",
+              "outline": "#757682",
+              "primary-fixed-dim": "#b5c4ff",
+              "secondary-fixed-dim": "#eac300",
+              "on-secondary-container": "#6f5c00",
+              "primary": "#00164b",
+              "on-primary": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-surface": "#1a1b27"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      h1, h2, h3, .brand-font {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-[#00164b]/80 backdrop-blur-md shadow-[0_20px_40px_rgba(26,27,39,0.06)] h-20">
+<div class="flex justify-between items-center px-8 h-full max-w-[1440px] mx-auto">
+<a href="index.html" class="text-2xl font-black italic tracking-tighter text-[#00164b] shrink-0 hover:opacity-80 transition-opacity">SHOP SISTERS</a>
+<div class="hidden md:flex items-center space-x-8 font-['Plus_Jakarta_Sans'] font-semibold text-sm tracking-tight">
+<a class="text-[#00164b] border-b-2 border-[#fdd403] pb-1 hover:text-[#002878] transition-colors duration-300" href="category.html">Sản phẩm</a>
+<a class="text-[#444651] hover:text-[#002878] transition-colors duration-300" href="brands.html">Thương hiệu</a>
+<a class="text-[#444651] hover:text-[#002878] transition-colors duration-300" href="offers.html">Ưu đãi</a>
+<a class="text-[#444651] hover:text-[#002878] transition-colors duration-300" href="inspirations.html">Cảm hứng</a>
+</div>
+<div class="flex items-center space-x-6 text-[#00164b] dark:text-[#fbf8ff]">
+<button class="material-symbols-outlined hover:text-[#002878] transition-colors">language</button>
+<button class="material-symbols-outlined hover:text-[#002878] transition-colors">person</button>
+<button class="material-symbols-outlined text-[#00164b] dark:text-[#fdd403] relative" data-weight="fill" style="font-variation-settings: 'FILL' 1;">
+                    shopping_cart
+                    <span class="absolute -top-2 -right-2 bg-secondary-container text-on-secondary-fixed text-[10px] font-bold px-1.5 py-0.5 rounded-full">3</span>
+</button>
+</div>
+</div>
+<div class="bg-[#e3e1f2] dark:bg-[#444651] h-[1px] opacity-20"></div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-32 pb-20 px-6 max-w-[1440px] mx-auto">
+<header class="mb-12">
+<h1 class="text-4xl md:text-5xl font-bold tracking-tight text-primary mb-2">Giỏ hàng của bạn</h1>
+<p class="text-on-surface-variant font-body">Bạn đang có 3 sản phẩm trong giỏ hàng nội thất cao cấp.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Cart Items List (Editorial Style) -->
+<div class="lg:col-span-8 space-y-8">
+<!-- Item 1 -->
+<div class="flex flex-col md:flex-row gap-8 pb-8 border-b border-outline-variant/20 items-center md:items-start">
+<div class="w-full md:w-48 aspect-square bg-surface-container-low rounded-xl overflow-hidden flex-shrink-0">
+<img alt="Ghế bành nhung cao cấp" class="w-full h-full object-cover" data-alt="luxury emerald green velvet armchair with gold legs in a minimalist bright white studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu8wPCD112Q2KdHKd8SuLHk2wA09wrKEd5ZkawqBlseY4jdaUx3qZbSCh_38HdvGxIkSo8ftcNLyrUWcGkjreVVwjfdg6b27uGCMmZmZtKCxzAffCy83I5F_zPQk8YBd6KrbyNGVveyBKj-5mJbT70MeXd2cOvlaX8QXP1EjtIoDzvQfZgmBQNbbrGRJNxEDXyGk_01QZ7peplYWVykcZTBJirz9nxEGIZaIvrKMWao00M3848fLo8nx2mAZ0gxPcOBGeKDsrW5A"/>
+</div>
+<div class="flex-grow space-y-2">
+<div class="flex justify-between">
+<h3 class="text-xl font-semibold text-primary">Ghế Bành Nhung Emerald</h3>
+<button class="material-symbols-outlined text-outline hover:text-error transition-colors">delete</button>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Bộ sưu tập Heritage. Chất liệu nhung nhập khẩu Pháp. Khung gỗ sồi tự nhiên.</p>
+<p class="text-xs font-bold text-on-tertiary-fixed-variant uppercase tracking-widest pt-2">Màu: Xanh Lục Bảo</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-full px-4 py-2 space-x-4">
+<button class="material-symbols-outlined text-sm">remove</button>
+<span class="font-bold text-primary">01</span>
+<button class="material-symbols-outlined text-sm">add</button>
+</div>
+<span class="text-2xl font-bold text-primary">12.500.000đ</span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col md:flex-row gap-8 pb-8 border-b border-outline-variant/20 items-center md:items-start">
+<div class="w-full md:w-48 aspect-square bg-surface-container-low rounded-xl overflow-hidden flex-shrink-0">
+<img alt="Bàn trà tối giản" class="w-full h-full object-cover" data-alt="minimalist circular white marble coffee table with black steel legs on a neutral aesthetic rug" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIDMxolPWAZXDSP5tDi9bN4_HGZdN6cIr4oRFePgR-STCgMET-nWqf0PYtP16nkaMSTehonhvWMFPYTz3wLawkYlL3dMhg0CsSigjZzQjXkyEHZBgKKSWI0BmxBGAbFZ1nyuNNF5HO1y2MU_oy1yWP67OmaXkwd18KuUUAYwYjFlMEysa_dOobraEp75BJ7xOnysu7WANAPIBMBOC9UGS-DZTGWOCUn-yDXPgQxfPhrP0s8HaYv9Yxd_8NQ5wc0s5n0c-E-vUnLg"/>
+</div>
+<div class="flex-grow space-y-2">
+<div class="flex justify-between">
+<h3 class="text-xl font-semibold text-primary">Bàn Trà Marble Lunar</h3>
+<button class="material-symbols-outlined text-outline hover:text-error transition-colors">delete</button>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Mặt đá cẩm thạch Ý Carrara. Chân thép sơn tĩnh điện đen mờ.</p>
+<p class="text-xs font-bold text-on-tertiary-fixed-variant uppercase tracking-widest pt-2">Size: Large (80cm)</p>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container rounded-full px-4 py-2 space-x-4">
+<button class="material-symbols-outlined text-sm">remove</button>
+<span class="font-bold text-primary">02</span>
+<button class="material-symbols-outlined text-sm">add</button>
+</div>
+<span class="text-2xl font-bold text-primary">17.000.000đ</span>
+</div>
+</div>
+</div>
+<!-- Shipping Estimation Component (Tonal Background) -->
+<div class="bg-surface-container-low rounded-2xl p-8 mt-12">
+<div class="flex items-center gap-4 mb-6">
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+<h2 class="text-lg font-bold text-primary">Ước tính phí vận chuyển</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Thành phố</label>
+<select class="w-full bg-surface-container-lowest border-none rounded-lg focus:ring-2 focus:ring-primary/20 font-body text-sm py-3">
+<option>Hồ Chí Minh</option>
+<option>Hà Nội</option>
+<option>Đà Nẵng</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Quận/Huyện</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-lg focus:ring-2 focus:ring-primary/20 font-body text-sm py-3 px-4" placeholder="Nhập quận của bạn" type="text"/>
+</div>
+</div>
+<p class="mt-4 text-xs text-on-surface-variant italic">* Phí vận chuyển cuối cùng sẽ được tính tại bước thanh toán dựa trên địa chỉ chính xác.</p>
+</div>
+</div>
+<!-- Order Summary (Glassmorphism Sidebar) -->
+<aside class="lg:col-span-4 sticky top-32">
+<div class="bg-surface-container-lowest rounded-3xl p-8 shadow-[0_20px_40px_rgba(26,27,39,0.06)] border border-white/50 backdrop-blur-sm">
+<h2 class="text-2xl font-bold text-primary mb-8">Tổng đơn hàng</h2>
+<div class="space-y-6 mb-8">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Tạm tính (3 sản phẩm)</span>
+<span class="font-semibold text-primary">29.500.000đ</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Phí vận chuyển dự kiến</span>
+<span class="font-semibold text-primary">Miễn phí</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Thuế VAT (8%)</span>
+<span class="font-semibold text-primary">2.360.000đ</span>
+</div>
+</div>
+<div class="bg-surface-variant/30 h-[1px] mb-8"></div>
+<!-- Promo Code Field -->
+<div class="mb-8 space-y-4">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Mã giảm giá</label>
+<div class="flex gap-2">
+<input class="flex-grow bg-surface-container border-none rounded-lg focus:ring-2 focus:ring-primary/20 font-body text-sm py-3 px-4" placeholder="SISTERS2024" type="text"/>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-lg font-bold text-sm hover:opacity-90 transition-opacity">Áp dụng</button>
+</div>
+</div>
+<div class="flex justify-between items-end mb-10">
+<span class="text-lg font-semibold text-primary">Tổng cộng</span>
+<div class="text-right">
+<span class="block text-3xl font-black text-primary leading-none">31.860.000đ</span>
+<span class="text-xs text-on-surface-variant">Đã bao gồm VAT</span>
+</div>
+</div>
+<!-- Checkout CTA -->
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-white py-5 rounded-xl font-bold text-lg shadow-xl shadow-primary/10 flex items-center justify-center gap-3 hover:scale-[1.02] active:scale-[0.98] transition-all">
+<span>Tiến hành thanh toán</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<div class="mt-8 flex items-center justify-center gap-6">
+<span class="material-symbols-outlined text-outline-variant text-4xl">payments</span>
+<span class="material-symbols-outlined text-outline-variant text-4xl">credit_card</span>
+<span class="material-symbols-outlined text-outline-variant text-4xl">account_balance</span>
+</div>
+</div>
+<div class="mt-8 px-4 text-center">
+<p class="text-xs text-on-surface-variant font-body leading-relaxed">
+                        Mua sắm an toàn với chính sách bảo mật thông tin hàng đầu. Hỗ trợ đổi trả trong vòng 30 ngày cho mọi đơn hàng nội thất.
+                    </p>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[2rem] mt-20 bg-[#e3e1f2] dark:bg-[#00164b] text-[#00164b] dark:text-[#fbf8ff]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-[1440px] mx-auto font-['Inter'] text-sm leading-relaxed">
+<div class="space-y-6">
+<a href="index.html" class="text-2xl font-black italic tracking-tighter text-[#00164b] shrink-0 hover:opacity-80 transition-opacity">SHOP SISTERS</a>
+<p class="text-[#444651] dark:text-[#e3e1f2]">Điểm đến của sự tinh tế và đẳng cấp trong từng món đồ nội thất tuyển chọn.</p>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold uppercase tracking-widest text-xs">Hỗ trợ</h4>
+<nav class="flex flex-col space-y-2">
+<a class="text-[#444651] dark:text-[#e3e1f2] hover:underline decoration-[#fdd403] decoration-2 underline-offset-4 transition-all" href="#">Dịch vụ khách hàng</a>
+<a class="text-[#444651] dark:text-[#e3e1f2] hover:underline decoration-[#fdd403] decoration-2 underline-offset-4 transition-all" href="#">Vận chuyển</a>
+<a class="text-[#444651] dark:text-[#e3e1f2] hover:underline decoration-[#fdd403] decoration-2 underline-offset-4 transition-all" href="#">Đổi trả</a>
+</nav>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold uppercase tracking-widest text-xs">Thông tin</h4>
+<nav class="flex flex-col space-y-2">
+<a class="text-[#444651] dark:text-[#e3e1f2] hover:underline decoration-[#fdd403] decoration-2 underline-offset-4 transition-all" href="#">Liên hệ</a>
+<a class="text-[#444651] dark:text-[#e3e1f2] hover:underline decoration-[#fdd403] decoration-2 underline-offset-4 transition-all" href="#">Bản tin</a>
+<a class="text-[#444651] dark:text-[#e3e1f2] hover:underline decoration-[#fdd403] decoration-2 underline-offset-4 transition-all" href="#">Điều khoản</a>
+</nav>
+</div>
+<div class="space-y-6">
+<h4 class="font-bold uppercase tracking-widest text-xs">Theo dõi chúng tôi</h4>
+<div class="flex space-x-4">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-container">social_leaderboard</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-container">account_circle</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-container">share</span>
+</div>
+</div>
+</div>
+<div class="max-w-[1440px] mx-auto px-12 pb-8 flex flex-col md:flex-row justify-between items-center gap-4 opacity-60 text-xs">
+<p>© 2024 SHOP SISTERS. Tất cả các quyền được bảo hộ.</p>
+<div class="flex gap-6">
+<span>Chính sách bảo mật</span>
+<span>Cookie Settings</span>
+</div>
+</div>
+</footer>
+<!-- FloatingActionButton (Chatbot trigger) -->
+<button class="fixed bottom-4 right-4 z-[60] bg-[#fdd403] text-[#00164b] shadow-[0_20px_40px_rgba(253,212,3,0.3)] hover:scale-110 hover:shadow-[0_25px_50px_rgba(253,212,3,0.4)] active:scale-95 transition-all duration-300 ease-out flex items-center gap-3 px-6 py-4 rounded-full">
+<span class="material-symbols-outlined">smart_toy</span>
+<span class="font-['Plus_Jakarta_Sans'] font-bold uppercase tracking-widest text-[10px]">Hỗ trợ AI</span>
+</button>
+<!-- Glassmorphic Language Toggle -->
+<div class="fixed bottom-8 left-8 z-50 bg-surface/70 backdrop-blur-[10px] px-4 py-2 rounded-full shadow-lg flex items-center gap-3 border border-white/20">
+<span class="text-[10px] font-bold text-primary">VN</span>
+<div class="w-4 h-[1px] bg-primary/20 rotate-90"></div>
+<span class="text-[10px] font-bold text-on-surface-variant opacity-50">EN</span>
+</div>
+</body></html>
