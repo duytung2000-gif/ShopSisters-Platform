@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SHOP SISTERS | Mua sắm Trực tiếp</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Manrope:wght@200..800&amp;family=Poppins:wght@300;400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-surface": "#1a1c1c",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-primary-container": "#8d6339",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#f0bd8b",
+                        "on-secondary-container": "#666730",
+                        "surface-container-high": "#e8e8e8",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-variant": "#e2e2e2",
+                        "on-primary-fixed": "#2c1600",
+                        "outline": "#79786a",
+                        "outline-variant": "#c9c7b7",
+                        "surface-container": "#eeeeee",
+                        "on-tertiary-container": "#65713d",
+                        "on-primary-fixed-variant": "#623f18",
+                        "primary-fixed-dim": "#f0bd8b",
+                        "background": "#f9f9f9",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#ffebdc",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#c9ca89",
+                        "inverse-surface": "#2f3131",
+                        "primary-fixed": "#ffdcbd",
+                        "tertiary-fixed": "#dbe9a9",
+                        "on-tertiary-fixed": "#171e00",
+                        "tertiary-fixed-dim": "#bfcd8f",
+                        "secondary-fixed": "#e6e7a3",
+                        "secondary-container": "#e6e7a3",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary-fixed-variant": "#484916",
+                        "on-secondary-fixed": "#1c1d00",
+                        "on-tertiary-fixed-variant": "#404b1b",
+                        "tertiary-container": "#e8f6b5",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#7d562d",
+                        "on-surface-variant": "#48473b",
+                        "surface": "#f9f9f9",
+                        "tertiary": "#586330",
+                        "primary": "#7d562d",
+                        "surface-dim": "#dadada",
+                        "error-container": "#ffdad6",
+                        "secondary": "#60612b",
+                        "on-background": "#1a1c1c"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Poppins"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Poppins', sans-serif; background-color: #f9f9f9; color: #1a1c1c; }
+        .glass-nav { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(20px); }
+        .primary-gradient { background: linear-gradient(135deg, #7d562d 0%, #ffebdc 100%); }
+        .editorial-shadow { box-shadow: 0 20px 40px rgba(26, 28, 28, 0.04); }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="selection:bg-secondary-container/30">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl flex justify-between items-center px-6 h-16">
+<div class="flex items-center gap-4">
+<button class="text-zinc-800 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="hidden sm:flex items-center gap-2 text-[10px] font-bold tracking-tighter text-zinc-400">
+<span class="text-zinc-900 border-b-2 border-primary">VN</span>
+<span class="text-zinc-300">|</span>
+<button class="hover:text-zinc-600">EN</button>
+</div>
+</div>
+<span class="text-xl font-black tracking-tighter text-zinc-900 font-['Plus_Jakarta_Sans']">SHOP SISTERS</span>
+<div class="flex items-center gap-4">
+<div class="flex sm:hidden items-center gap-2 text-[10px] font-bold tracking-tighter text-zinc-400">
+<span class="text-zinc-900 border-b-2 border-primary">VN</span>
+<span class="text-zinc-300">|</span>
+<button class="hover:text-zinc-600">EN</button>
+</div>
+<button class="text-zinc-800 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</nav>
+<main class="pt-16 pb-24">
+<!-- Live Now Hero -->
+<section class="relative w-full aspect-[16/9] md:aspect-[21/9] overflow-hidden bg-surface-container-highest">
+<img alt="Live Stream" class="w-full h-full object-cover" data-alt="Cinematic shot of a bright modern European pharmacy interior with wooden shelves and organized premium skincare products in Berlin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvWqtz10Duv_-YleqkdlICMYoIMkmjbzmzoft6BsQso9a83NhGa0k-JbvAasMNMzAJuWq8kjD7vzAySPoXzF0lzfR76Wnrztl8_AviGQmaR8ekZsZXtMRZrEtXAx1u5OxkLG3vC5kyyNla-J05cNmWAaamOxNoCAcr_PjhheYOt5Ad4Zcsp6BZbakG8CIaWRvIaVFu3ozpDWazOfwfscpC_MZ8lyIDZnlt1A8LrC13xwRUI7U7YbMBhDmuBDeZ_sxfZqhwQlDai7jO"/>
+<div class="absolute inset-0 bg-black/20"></div>
+<!-- LIVE INDICATOR -->
+<div class="absolute top-6 left-6 flex items-center gap-2 bg-error text-white px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">
+<span class="w-2 h-2 bg-white rounded-full animate-pulse"></span>
+            TRỰC TIẾP
+            <span class="ml-2 opacity-80 border-l border-white/30 pl-2">1.2K NGƯỜI XEM</span>
+</div>
+<!-- CHAT OVERLAY -->
+<div class="absolute bottom-6 left-6 w-64 md:w-80 h-48 flex flex-col justify-end space-y-2 pointer-events-none">
+<div class="bg-black/30 backdrop-blur-md rounded-xl p-3 text-white text-sm max-w-fit">
+<span class="font-bold text-[#f2f3ae]">Clara B.</span> Ôi mình cần serum đó ngay!
+            </div>
+<div class="bg-black/30 backdrop-blur-md rounded-xl p-3 text-white text-sm max-w-fit">
+<span class="font-bold text-[#f2f3ae]">Sisters_Fan</span> Vitamin tổng hợp đã có hàng lại chưa ạ?
+            </div>
+<div class="bg-black/30 backdrop-blur-md rounded-xl p-3 text-white text-sm max-w-fit">
+<span class="font-bold text-[#f2f3ae]">Elena_M</span> Dược mỹ phẩm Đức là số 1 luôn!
+            </div>
+</div>
+<!-- PRODUCT CARDS OVERLAY -->
+<div class="absolute bottom-6 right-6 flex flex-col gap-3">
+<div class="flex items-center gap-3 bg-white/90 backdrop-blur-xl p-3 rounded-xl shadow-lg border-l-4 border-secondary max-w-[280px]">
+<img alt="Serum" class="w-16 h-16 rounded-lg object-cover" data-alt="Close-up of a blue glass Balea Hyaluron Serum bottle with a dropper on a clean white surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyLaIb01ra5qbkbYzfy-Emp3yFoOh6NJu2pD2n0UR-zlJYbxscgY24tb1LwX4gnGI9lgh4keYyNLNwzAQmEry4i-tEuj4bS5G8H2KbXMyGFoDXlZoLpIOpEyRKPpLqt1WrgiyChFk8UsP96HRwL8OXAYpmO6XEmTm1e1M8QPQprwdWk9pKdE7m3aJPl4WT_4m_ZSuCMO1pKS2O2vq1H1EQbn5toINr3gr7Z0Pb2P2fRe0_A1-B_ouAfoZn096e_LoKakGe-hRF9JPR"/>
+<div class="flex-1">
+<p class="text-[10px] font-bold text-secondary uppercase tracking-tighter">Đang Giới Thiệu</p>
+<h4 class="text-sm font-semibold text-zinc-900 leading-tight">Balea Hyaluron Serum</h4>
+<button class="mt-1 text-xs font-bold text-primary underline underline-offset-2">Mua ngay</button>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-white/90 backdrop-blur-xl p-3 rounded-xl shadow-lg border-l-4 border-primary/40 max-w-[280px]">
+<img alt="Vitamins" class="w-16 h-16 rounded-lg object-cover" data-alt="Orange and white packaging of Doppelherz multivitamins on a neutral beige background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFYXUPUXhz8UmrYqnTMU8HKaWioCA_povCnHOYArGeEQnDeS5bKgsZ3Us24eqvYxfs1_xe7z1ayLjYpJ6pryrJkS9kww5oX_HVoaugF1JAsr2rs8UE4-IyrlQDDkDUCNfoK3gR_ylWzGSh-OF02ev26Mb-KoBqd1-auQw9YmiXDBjCz_cYj0tCgvF7xVz8uQ_K5h77NGqvm5rtwSKUdtW7cYguZJMfoxYOkmffguRNH88TVSnLQRy-QhjV-9iGS5JvIPQwmGQWF62M"/>
+<div class="flex-1">
+<p class="text-[10px] font-bold text-secondary-fixed-variant uppercase tracking-tighter">Tiếp Theo</p>
+<h4 class="text-sm font-semibold text-zinc-900 leading-tight">Doppelherz Vitamins</h4>
+<button class="mt-1 text-xs font-bold text-primary underline underline-offset-2">Mua ngay</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Streams -->
+<section class="max-w-7xl mx-auto px-6 mt-16">
+<div class="flex justify-between items-end mb-8">
+<div>
+<span class="text-label-md font-bold text-secondary tracking-widest uppercase text-xs">Luôn Cập Nhật</span>
+<h2 class="text-3xl font-headline font-bold text-zinc-900 mt-1">Chuyến đi Sắp tới</h2>
+</div>
+<button class="text-sm font-bold text-zinc-500 hover:text-zinc-900 transition-colors">Xem Lịch trình</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Trip Card 1 -->
+<div class="group relative bg-surface-container-low rounded-xl overflow-hidden">
+<div class="aspect-video overflow-hidden">
+<img alt="Berlin" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Wide shot of the Berlin skyline including the TV Tower at dusk with soft street lights appearing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjuEjAzGyi1rySAKJw4v0-uMGg5xQkqlewRoc8_8PZHe3oQzNoSTzqVTsUQVh7nNSk-42JAjLoYS2uZR6bjsmW9YKbrnpGO1nUmUs4dx6wTPWYsRHwIhy7Fu0PyZRUoSK-vzPIMCjgd1Kxnh_O4reu1WtGv2uZsMeeTqo4l1MQRGG3yIjUuddAsSk_5tL0o2HetuHZuuOnjlOwtDkGXwCizTAAvkc8Oj0yiwZu70S0gbxw87MkCWwXeCvuOx1Kp93rzI1mE-br-j_A"/>
+</div>
+<div class="p-6">
+<p class="text-xs font-bold text-primary mb-1">24 THÁNG 5 • 10:00 SA (CET)</p>
+<h3 class="text-xl font-headline font-bold text-zinc-900">Hành trình tại DM Berlin</h3>
+<p class="text-sm text-zinc-600 mt-2 line-clamp-2">Cùng chúng mình khám phá những sản phẩm làm đẹp hữu cơ tốt nhất tại thủ đô nước Đức.</p>
+<button class="mt-6 w-full py-3 bg-[#f2f3ae] text-zinc-900 font-bold rounded-xl text-sm transition-transform active:scale-95">Nhắc tôi</button>
+</div>
+</div>
+<!-- Trip Card 2 -->
+<div class="group relative bg-surface-container-low rounded-xl overflow-hidden">
+<div class="aspect-video overflow-hidden">
+<img alt="Munich" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Traditional Bavarian architecture in Munich's Marienplatz with warm sunlight reflecting off ancient stone facades" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHK_t8ig5kcAsVjNzF7kutzKfZjOm2d1_GaWoTb7ECmi3tyyEJLxDz6qotga9B6lpAVgEWBpp3jkq0zYm97xxXTfDYTHnjaTl579TfPqL1xYL0xhe3K5k8mXVDcmXZnR0Jkz4ZipUSzuGf7QuLDrM9XbCwt4YMiwsHelulkB5cGG-FLOeximV-VPfJAhQRj1wegQONmyqcOrOiLnEeMcca-hQpULQx12SQGRc5oIHokM7aaGsaX0uIgNfwqSJ3PAYUNLni-92Vq5VS"/>
+</div>
+<div class="p-6">
+<p class="text-xs font-bold text-primary mb-1">27 THÁNG 5 • 02:00 CH (CET)</p>
+<h3 class="text-xl font-headline font-bold text-zinc-900">Săn đồ Rossmann tại Munich</h3>
+<p class="text-sm text-zinc-600 mt-2 line-clamp-2">Buổi săn hàng sức khỏe và sắc đẹp huyền thoại ngay giữa lòng Bavaria.</p>
+<button class="mt-6 w-full py-3 bg-surface-container-highest text-zinc-900 font-bold rounded-xl text-sm transition-transform active:scale-95">Nhắc tôi</button>
+</div>
+</div>
+<!-- Trip Card 3 -->
+<div class="group relative bg-surface-container-low rounded-xl overflow-hidden hidden lg:block">
+<div class="aspect-video overflow-hidden">
+<img alt="Paris" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Charming Parisian street corner with a classic green cross pharmacy sign at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3iE6wWryZpqWUa9vIDMPWkNXH6OcVFMcANODbnIwD50CG8lTWygxy3mdRGYCYlKKBOngifZYZDd7w4KYmvx5XUhssN07f7O9IsKMlj_Q5y3TdjnLcUFX55Xno6AwW0dgE3y6jijhbDIGwvngumIP26MwRGkVCXcQO1mgzpge8xq1656FhnxEEpCfjilGiM1mWhzhuiUfkgK5IVFT52Dj76BBDNRUtNPP2gwVtpfvYmIqi4nyz9E_Qp7fORMZwTQZND19CxMV3hZN2"/>
+</div>
+<div class="p-6">
+<p class="text-xs font-bold text-primary mb-1">01 THÁNG 6 • 09:00 SA (CET)</p>
+<h3 class="text-xl font-headline font-bold text-zinc-900">Dược Mỹ Phẩm Pháp Yêu Thích</h3>
+<p class="text-sm text-zinc-600 mt-2 line-clamp-2">Chuyến ghé thăm hàng tháng của chúng mình tới các hiệu thuốc mang tính biểu tượng tại Saint-Germain.</p>
+<button class="mt-6 w-full py-3 bg-surface-container-highest text-zinc-900 font-bold rounded-xl text-sm transition-transform active:scale-95">Nhắc tôi</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Past Streams Grid -->
+<section class="bg-surface-container-low mt-24 py-20 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="mb-12 text-center">
+<span class="text-label-md font-bold text-secondary tracking-widest uppercase text-xs">Điểm nhấn đã qua</span>
+<h2 class="text-3xl font-headline font-bold text-zinc-900 mt-1">Xem lại</h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+<!-- Past Stream 1 -->
+<div class="space-y-3 cursor-pointer group">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden">
+<img alt="Past Trip" class="w-full h-full object-cover transition-transform group-hover:scale-105" data-alt="Elegant close-up of skin care tubes arranged artistically on a light grey stone surface with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYHc6Ce7CL_iwxVGYhZ3MgWo1yY6a3VvlN30_iMaCItDVzqCrp6PWWecqte5KyKrh9S0SSOKeT_CtUHu1zmqobvBH1Ql3_b5z1Vs2OO1Piuvgf8KVbDvIl9yxoU-ge9WruhA1qRsig8H2fUoWxNFhAuD95H4WIHd71tyaIjDZUOKUjssTerCtEzN6SHulZSqXJ-FWGL12awN36-TCKDrI3uYWm9lpa_1tG6ygC9jycanKL35NhAagVp49L15C-2Aj1xjCo36VncZsP"/>
+<div class="absolute inset-0 bg-black/10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white text-5xl" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute bottom-2 right-2 bg-black/60 text-white text-[10px] px-2 py-0.5 rounded font-bold">12:45</div>
+</div>
+<h4 class="font-bold text-sm text-zinc-900 group-hover:text-primary transition-colors">Bí mật Kem chống nắng Đức</h4>
+</div>
+<!-- Past Stream 2 -->
+<div class="space-y-3 cursor-pointer group">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden">
+<img alt="Past Trip" class="w-full h-full object-cover transition-transform group-hover:scale-105" data-alt="Interior of a luxury boutique with wooden shelves and premium packaging visible in the background blurred focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8mNyTDTNE6nfii3D5h5l9NcHuhn1xNRCLUG0WkX2ZjhN-6n-_qrN_0VfMLbtYhySuDuL3jPk2T_0dwjfqqxntJ8ytx5D8FXcNT_eBMm6khDBW9Wa_jXyhq1pqHJxgIScbma3Nps0L6t8aKxsv7qE7l9ogAN5VfCyguGnswr6J0hpqF8LJGz1RMnIrb3GxTBQ1PNZLrbx4qnPB3TXqWVhu5EYgC7rS75aNYIcyt1brxzYlQGK3NmEbsH4oimrq3fuDMSXls4d9kX-8"/>
+<div class="absolute inset-0 bg-black/10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white text-5xl" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute bottom-2 right-2 bg-black/60 text-white text-[10px] px-2 py-0.5 rounded font-bold">24:10</div>
+</div>
+<h4 class="font-bold text-sm text-zinc-900 group-hover:text-primary transition-colors">Vẻ đẹp Mùa xuân Frankfurt</h4>
+</div>
+<!-- Past Stream 3 -->
+<div class="space-y-3 cursor-pointer group">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden">
+<img alt="Past Trip" class="w-full h-full object-cover transition-transform group-hover:scale-105" data-alt="Collection of colorful European skincare product tubes laying flat on a pastel yellow background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXZWXXqRmxf7T0M57qt-eWT_tv5S2DM-fgM5zAU3I2qkL3oerGvM48nIl8ptQbJ8KLLMHKbRHrW-pj4fa08Bl86jBfRXR0orU5m4QHBGktCh6GTVzyJl1MLQ8YVUyolSgvFWzQpDOeRfjbAfoVjE6V2_niDsMpNJ6CP47aKxDM48Dng1v1i459CxRXHwxwp_iszAHWVVjAk4Na2K-3GHwpf9gFsfcM1V2VUwrtX25gSRexlifn-6OzC5s-53gmS7Ga7ydh2aU5HwLE"/>
+<div class="absolute inset-0 bg-black/10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white text-5xl" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute bottom-2 right-2 bg-black/60 text-white text-[10px] px-2 py-0.5 rounded font-bold">18:02</div>
+</div>
+<h4 class="font-bold text-sm text-zinc-900 group-hover:text-primary transition-colors">The Ordinary: Độc quyền tại EU</h4>
+</div>
+<!-- Past Stream 4 -->
+<div class="space-y-3 cursor-pointer group">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden">
+<img alt="Past Trip" class="w-full h-full object-cover transition-transform group-hover:scale-105" data-alt="Artistic stack of various skincare bottles with clear liquids and minimalist labeling against a neutral wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYSZDjcXScjoLQIk6jFuEQEsowLgpf7I4jec1Sk3MZ_AG2tuctKxGzE38LLxpeYNE1ycRvNu1zmIO_tK4klONwELYFQpxvF0Vmfp2u4FRfAERw-GzDv6YuNlLqRauPpckWIEhaYAXQ-rey-4VeO0rDEYBAY4Jx-Ri5b22MySjD1IHuGIo5k8LYxqy8bgyhi2OS0GsiA5vB8FzI51iBJ88-QD_pFg4ciPtdxivDckSmNbON7YewFxSofQp7mPeUowj5tXXEGzDev6AK"/>
+<div class="absolute inset-0 bg-black/10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white text-5xl" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute bottom-2 right-2 bg-black/60 text-white text-[10px] px-2 py-0.5 rounded font-bold">31:55</div>
+</div>
+<h4 class="font-bold text-sm text-zinc-900 group-hover:text-primary transition-colors">Tuyệt phẩm Nhà thuốc Thụy Sĩ</h4>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-8 bg-zinc-50 border-t border-zinc-100">
+<div class="flex flex-col items-center space-y-6 text-center max-w-7xl mx-auto">
+<span class="text-lg font-black text-zinc-900 font-headline">SHOP SISTERS</span>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-zinc-500 hover:text-zinc-900 transition-colors font-['Manrope'] text-sm tracking-wide" href="#">Vận chuyển</a>
+<a class="text-zinc-500 hover:text-zinc-900 transition-colors font-['Manrope'] text-sm tracking-wide" href="#">Câu chuyện của chúng mình</a>
+<a class="text-zinc-500 hover:text-zinc-900 transition-colors font-['Manrope'] text-sm tracking-wide" href="#">Riêng tư</a>
+<a class="text-zinc-500 hover:text-zinc-900 transition-colors font-['Manrope'] text-sm tracking-wide" href="#">Liên hệ</a>
+</div>
+<div class="bg-zinc-200 h-[1px] w-full mt-8 opacity-50"></div>
+<p class="text-zinc-500 font-['Manrope'] text-xs mt-4">© 2024 SHOP SISTERS. Di sản Châu Âu được chọn lọc.</p>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<div class="fixed bottom-0 w-full z-50 rounded-t-xl bg-white/70 backdrop-blur-xl flex justify-around items-center pt-2 pb-6 shadow-[0_-10px_30px_rgba(0,0,0,0.03)]">
+<div class="flex flex-col items-center justify-center text-zinc-400 px-4 py-1 hover:text-zinc-600 transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Khám phá</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-900 bg-[#f2f3ae]/40 rounded-xl px-4 py-1 transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="live_tv" style="font-variation-settings: 'FILL' 1;">live_tv</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Trực tiếp</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-400 px-4 py-1 hover:text-zinc-600 transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Lịch trình</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-400 px-4 py-1 hover:text-zinc-600 transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Cá nhân</span>
+</div>
+</div>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const texts = document.querySelectorAll('*');
+      texts.forEach(el => {
+        if (!el.children.length) {
+          const txt = el.textContent.trim();
+          if (["SHOP SISTERS"].includes(txt)) {
+            let target = el;
+            if(el.tagName === 'SPAN' || el.tagName === 'H1') target = el;
+            target.style.cursor = 'pointer';
+            target.addEventListener('click', () => window.location.href = 'index.html');
+          }
+          else if (["Cửa hàng", "Sản phẩm", "Danh mục", "THÊM VÀO GIỎ", "MUA NGÀY", "Mua ngay"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'products.html');
+          }
+          else if (["Combo", "Gói Combo Đặc biệt"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'combo.html');
+          }
+          else if (["Khuyến mãi", "Sale", "Sản phẩm Bán chạy"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'sale.html');
+          }
+          else if (["Livestream", "Trực tiếp"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'livestream.html');
+          }
+          else if (["Liên hệ", "Hỗ trợ", "Trợ giúp"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'contact.html');
+          }
+          else if (txt === "home" || txt === "home_filled") {
+            el.parentElement.style.cursor = 'pointer';
+            el.parentElement.addEventListener('click', () => window.location.href = 'index.html');
+          }
+        }
+      });
+    });
+  </script>  <script src="chatbot.js"></script>
+</body></html>

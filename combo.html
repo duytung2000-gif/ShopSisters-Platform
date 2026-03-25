@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gói Combo | SHOP SISTERS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-tint": "#60622c",
+                        "on-tertiary-fixed": "#4b3401",
+                        "primary-container": "#e6e7a3",
+                        "secondary-dim": "#535353",
+                        "tertiary-fixed-dim": "#e9c485",
+                        "secondary-fixed-dim": "#d6d4d4",
+                        "secondary-fixed": "#e4e2e2",
+                        "on-primary-container": "#535520",
+                        "tertiary-container": "#f8d291",
+                        "surface-bright": "#f9f9f8",
+                        "on-primary-fixed": "#40420e",
+                        "primary-dim": "#545621",
+                        "primary-fixed": "#e6e7a3",
+                        "on-tertiary": "#fff8f2",
+                        "outline-variant": "#afb3b2",
+                        "on-tertiary-container": "#604613",
+                        "inverse-surface": "#0c0f0e",
+                        "surface-container-low": "#f3f4f3",
+                        "on-secondary": "#fbf8f8",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#6e1400",
+                        "on-surface-variant": "#5b605f",
+                        "surface": "#f9f9f8",
+                        "on-background": "#2f3333",
+                        "primary-fixed-dim": "#d7d896",
+                        "on-tertiary-fixed-variant": "#6b501c",
+                        "surface-container-highest": "#e0e3e2",
+                        "on-surface": "#2f3333",
+                        "secondary": "#5f5f5f",
+                        "on-primary-fixed-variant": "#5d5e28",
+                        "on-secondary-fixed-variant": "#5c5b5b",
+                        "on-primary": "#fcfdb7",
+                        "error": "#a73b21",
+                        "tertiary-dim": "#6a4f1b",
+                        "surface-dim": "#d7dbda",
+                        "tertiary-fixed": "#f8d291",
+                        "secondary-container": "#e4e2e2",
+                        "inverse-on-surface": "#9c9d9c",
+                        "error-dim": "#791903",
+                        "outline": "#777c7b",
+                        "background": "#f9f9f8",
+                        "error-container": "#fd795a",
+                        "on-secondary-container": "#525252",
+                        "surface-container": "#eceeed",
+                        "on-error": "#fff7f6",
+                        "primary": "#60622c",
+                        "inverse-primary": "#fdfeb8",
+                        "on-secondary-fixed": "#3f3f3f",
+                        "tertiary": "#775a26",
+                        "surface-variant": "#e0e3e2",
+                        "surface-container-high": "#e6e9e8"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .asymmetric-clip {
+            clip-path: polygon(0 0, 100% 5%, 100% 100%, 0 95%);
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f2f3ae]/80 dark:bg-stone-900/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#60622c] dark:text-[#e6e7a3] cursor-pointer hover:opacity-70 transition-opacity">menu</span>
+<h1 class="text-2xl font-black tracking-tighter text-[#60622c] dark:text-[#e6e7a3] uppercase font-headline">SHOP SISTERS</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:opacity-70 transition-opacity duration-300 font-label" href="#">Cửa hàng</a>
+<a class="text-[#60622c] dark:text-[#e6e7a3] font-bold border-b-2 border-[#60622c] font-label" href="#">Combo</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:opacity-70 transition-opacity duration-300 font-label" href="#">Bộ sưu tập</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:opacity-70 transition-opacity duration-300 font-label" href="#">Cá nhân</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="text-[10px] font-bold tracking-widest text-[#60622c] dark:text-[#e6e7a3] flex items-center gap-1 border border-[#60622c]/20 px-2 py-1 rounded">
+<span class="opacity-100">VN</span>
+<span class="opacity-30">|</span>
+<span class="opacity-40 hover:opacity-100 cursor-pointer">EN</span>
+</div>
+<span class="material-symbols-outlined text-[#60622c] dark:text-[#e6e7a3] cursor-pointer hover:opacity-70 transition-opacity">shopping_bag</span>
+</div>
+</div>
+</header>
+<main class="pt-20 pb-24">
+<!-- Hero Banner -->
+<section class="relative w-full h-[530px] min-h-[500px] flex items-center overflow-hidden bg-surface-container-low">
+<div class="absolute inset-0 z-0">
+<img alt="Dược mỹ phẩm Châu Âu cao cấp" class="w-full h-full object-cover opacity-80" data-alt="Elegant display of high-end skincare bottles on a white marble surface with soft natural sunlight from a Parisian window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5icczPnHtSRjwNd3y17iyMyAfIUwp7yalinCkaDjiLADnIOpjQnYSIjSOyr0fKAv9fdXAvLhpj1V5IFLtl64KWF1fJzf3wJgv14W1VZFH5TcaOUHKkelZputQ5Gmq_pZt4ZqM-t1iRVSYLL1QyLPJt0-keKo8P9keEHckrKfE5b4nwnGAG1M4cEqNr-TDbTThwz5s8SZZo6iQWI6sLB0rKABJLkW3Hv7DHdrM3hNGBhl7pLruFlkSB1azFTPDfke3jaltkE3dDoa-"/>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+<div class="max-w-2xl bg-surface/40 backdrop-blur-md p-10 rounded-lg border border-white/20">
+<span class="inline-block text-primary font-bold tracking-[0.2em] uppercase text-xs mb-4 font-label">Xưởng Nghệ Thuật Kỹ Thuật Số Tuyển Chọn</span>
+<h2 class="text-5xl md:text-7xl font-extrabold font-headline leading-tight text-on-surface mb-6 tracking-tighter">
+<span class="text-primary italic">Combo Châu Âu</span> Độc quyền
+                </h2>
+<p class="text-xl text-on-surface-variant mb-8 font-medium">Tiết kiệm đến 30% cho các sản phẩm thiết yếu cao cấp xách tay được tuyển chọn bởi chuyên gia của chúng tôi.</p>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-md font-bold tracking-wide hover:opacity-90 transition-all scale-100 active:scale-95 shadow-lg">
+                    KHÁM PHÁ CÁC COMBO
+                </button>
+</div>
+</div>
+</section>
+<!-- Deal of the Week -->
+<section class="max-w-7xl mx-auto px-6 mt-20">
+<div class="flex flex-col md:flex-row gap-12 items-center bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border border-outline-variant/10">
+<div class="w-full md:w-1/2 relative">
+<div class="absolute -top-4 -left-4 bg-tertiary text-on-tertiary px-6 py-2 z-10 font-bold uppercase tracking-widest text-xs">ƯU ĐÃI TRONG TUẦN</div>
+<div class="bg-surface-container-low p-4 rounded-lg">
+<img alt="The German Glow Kit" class="w-full h-[450px] object-cover rounded shadow-md" data-alt="Close up of German pharmaceutical skincare products, minimalist packaging, cool morning light with soft shadows on a beige background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRLk799uZl5qkfFcBb4EsfjkFX8im6A7M1O4kX_1l0rQtKWCRo4YLWeZ8UZjk0_eDDtOKcRb6WmyY9vjeIeZA6ZkDoQvHmVX92ql4xifCNV5kp8wynzDf8xwEXNpRD6If68anulMkBselvbttTaAhGEXSe5Wu7Fd2CgWsDjx48ld6HJ1wKaXSH1amzw9E-Z7rarhrZkHVkEG5EOq7Bq79ibEtUXyzIY8e1p45vdJk9v9zgKMV64eJQemyoJv5UoqeT-m0J5K7a-3_V"/>
+</div>
+</div>
+<div class="w-full md:w-1/2 space-y-6">
+<h3 class="text-4xl font-extrabold font-headline text-on-surface tracking-tight">Bộ Kit Sáng Da Nước Đức</h3>
+<p class="text-lg text-on-surface-variant leading-relaxed">Bộ đôi cấp ẩm tối thượng kết hợp Serum Hyaluron biểu tượng của Balea cùng Vitamin C tăng cường chuyên sâu. Nhập khẩu trực tiếp từ Berlin.</p>
+<div class="grid grid-cols-4 gap-4 py-6 border-y border-outline-variant/20">
+<div class="text-center">
+<div class="text-3xl font-bold font-headline text-primary">02</div>
+<div class="text-[10px] uppercase tracking-tighter text-on-surface-variant font-bold">Ngày</div>
+</div>
+<div class="text-center border-l border-outline-variant/20">
+<div class="text-3xl font-bold font-headline text-primary">14</div>
+<div class="text-[10px] uppercase tracking-tighter text-on-surface-variant font-bold">Giờ</div>
+</div>
+<div class="text-center border-l border-outline-variant/20">
+<div class="text-3xl font-bold font-headline text-primary">38</div>
+<div class="text-[10px] uppercase tracking-tighter text-on-surface-variant font-bold">Phút</div>
+</div>
+<div class="text-center border-l border-outline-variant/20">
+<div class="text-3xl font-bold font-headline text-primary">52</div>
+<div class="text-[10px] uppercase tracking-tighter text-on-surface-variant font-bold">Giây</div>
+</div>
+</div>
+<div class="flex items-center gap-6 pt-4">
+<div>
+<span class="text-stone-400 line-through text-lg block">1.500.000đ</span>
+<span class="text-3xl font-black text-[#60622c]">1.050.000đ</span>
+</div>
+<span class="bg-primary-container text-on-primary-container px-4 py-1 rounded-full text-sm font-bold">-30% GIẢM</span>
+</div>
+<button class="w-full py-5 bg-primary text-on-primary font-bold rounded hover:opacity-90 transition-all flex justify-center items-center gap-2">
+<span class="material-symbols-outlined">shopping_cart</span>
+                    MUA NGAY ƯU ĐÃI
+                </button>
+</div>
+</div>
+</section>
+<!-- Combo Packages Grid -->
+<section class="max-w-7xl mx-auto px-6 mt-24">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-4xl font-extrabold font-headline tracking-tighter mb-2">Các Gói Combo</h2>
+<p class="text-on-surface-variant font-medium">Quy trình dưỡng da hiệp đồng được thiết kế cho hiệu quả tối ưu.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-1 hover:gap-2 transition-all">
+                Xem Tất Cả <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Combo Card 1 -->
+<div class="bg-surface-container-lowest group cursor-pointer border border-transparent hover:border-primary/10 transition-all duration-500 overflow-hidden">
+<div class="relative aspect-[4/5] bg-surface-container-low p-4 overflow-hidden">
+<img alt="Vitamin C + Serum Duo" class="w-full h-full object-cover rounded-sm transition-transform duration-700 group-hover:scale-110" data-alt="Duo of orange and white serum bottles placed on a textured stone surface with citrus slices nearby, bright fresh lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApdW8kGK5ne9L8_n9ddoEg1WvnTcSL0mcsMvHpoqoBh8f1QuN9qjXStPNt6J1syJYB_7nsoLVjeJddeiTa2-FKweOIUP7cGin9lKGdRlHKkBM-Ar0T8jSu6n5g3l7IiDLnvMG7sQbgQ8HNsvuF_3bOWH-ZarOqH1BVnLgDKnJUc-TwvT3NkmdpwA8zOxMg8RW3ymHSCf1BMD3ENrsTFhCbC_K4fDzKtDjHlkzJul9UOo1-IQF-IWs-solo2KuztJhDkQ42ytRAnBFq"/>
+<div class="absolute top-4 right-4 bg-primary text-on-primary px-3 py-1 font-bold text-xs">TIẾT KIỆM 20%</div>
+</div>
+<div class="p-6">
+<span class="text-[10px] text-primary font-bold uppercase tracking-widest">Duo Sáng Da</span>
+<h4 class="text-xl font-bold font-headline mt-1 mb-3">Balea Vitamin C &amp; Hyaluron</h4>
+<div class="flex items-center gap-3 mb-6">
+<span class="text-on-surface font-bold text-lg">1.200.000đ</span>
+<span class="text-stone-400 line-through text-sm">1.500.000đ</span>
+</div>
+<button class="w-full py-3 bg-secondary-container text-on-secondary-container font-bold hover:bg-primary hover:text-on-primary transition-all">THÊM VÀO GIỎ</button>
+</div>
+</div>
+<!-- Combo Card 2 -->
+<div class="bg-surface-container-lowest group cursor-pointer border border-transparent hover:border-primary/10 transition-all duration-500 overflow-hidden">
+<div class="relative aspect-[4/5] bg-surface-container-low p-4 overflow-hidden">
+<img alt="French Pharmacy Essentials" class="w-full h-full object-cover rounded-sm transition-transform duration-700 group-hover:scale-110" data-alt="Artistic arrangement of French pharmacy skincare products, blue and white aesthetic, clean clinical look with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDww2WZnb8GuK84QeaodEp5OdsvutWjCJ8b9oc5S-6vnnz72bb-EU8DwVd2MOM8Bp-0ecSBJTpsLmpRIJ7cdIRwGRrojApLCI_xctkx1rRIJGw_wM2uifIGLiM0sj4hDLaqRxRjSatQ_H075M-5pHN863Ry0dbv9iaWWrLfETWXBPvEPnbVQMxm4AsPtH9_ji56Bk_h4RdTWAnXRUOBxQZQTGdntbzJU2gWgxIEM5lA_YT00GBCyK28w_fxkK9nsfb7PulIo_QvCCIV"/>
+<div class="absolute top-4 right-4 bg-primary text-on-primary px-3 py-1 font-bold text-xs">TIẾT KIỆM 15%</div>
+</div>
+<div class="p-6">
+<span class="text-[10px] text-primary font-bold uppercase tracking-widest">Bộ Kit Nhạy Cảm</span>
+<h4 class="text-xl font-bold font-headline mt-1 mb-3">Tươi Mới Khoáng Nóng Paris</h4>
+<div class="flex items-center gap-3 mb-6">
+<span class="text-on-surface font-bold text-lg text-[#60622c]">850.000đ</span>
+<span class="text-stone-400 line-through text-sm">1.000.000đ</span>
+</div>
+<button class="w-full py-3 bg-secondary-container text-on-secondary-container font-bold hover:bg-primary hover:text-on-primary transition-all">THÊM VÀO GIỎ</button>
+</div>
+</div>
+<!-- Combo Card 3 -->
+<div class="bg-surface-container-lowest group cursor-pointer border border-transparent hover:border-primary/10 transition-all duration-500 overflow-hidden">
+<div class="relative aspect-[4/5] bg-surface-container-low p-4 overflow-hidden">
+<img alt="Night Routine Set" class="w-full h-full object-cover rounded-sm transition-transform duration-700 group-hover:scale-110" data-alt="Deep purple and dark glass skincare jars on a wooden vanity with a single candle flame reflecting in the glass, moody evening lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPa0mn7ylyu2gu5H3Mi12GXterXroS7IPiNCzKsjjGcD_sDie6RX5QIcPTEh30J9E-82crjqUlFZXZfm8S_FLhbTGalxprUd4LVnJ2gMRFj2UleVWIYdo6XxXfbCCDpqBFcZUoK6ilp95D-HXJbwga2S-4r8pu52FeIqqHh17HacyBAKj3xH0I5TlUVDi-bTLgUgm0jy5RccPaf8A7FTamqdSogQyrV8n8mPjOoaduQbIsNiBA7uEufeR48Klcg2LtP3zNRiiyFFtK"/>
+<div class="absolute top-4 right-4 bg-primary text-on-primary px-3 py-1 font-bold text-xs">TIẾT KIỆM 25%</div>
+</div>
+<div class="p-6">
+<span class="text-[10px] text-primary font-bold uppercase tracking-widest">Phục Hồi Ban Đêm</span>
+<h4 class="text-xl font-bold font-headline mt-1 mb-3">Berlin Midnight Recovery</h4>
+<div class="flex items-center gap-3 mb-6">
+<span class="text-on-surface font-bold text-lg">2.100.000đ</span>
+<span class="text-stone-400 line-through text-sm">2.800.000đ</span>
+</div>
+<button class="w-full py-3 bg-secondary-container text-on-secondary-container font-bold hover:bg-primary hover:text-on-primary transition-all">THÊM VÀO GIỎ</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Section -->
+<section class="bg-stone-100 mt-32 py-24">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-extrabold font-headline mb-4 tracking-tighter">Tại sao nên chọn combo?</h2>
+<p class="text-stone-500 max-w-lg mx-auto font-medium">Chúng tôi tin vào sự cộng hưởng được tuyển lọc thay vì những chiếc bàn trang điểm lộn xộn. Đây là lời hứa từ Shop Sisters.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center space-y-4">
+<div class="w-16 h-16 bg-primary/10 text-primary rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<h5 class="text-xl font-bold font-headline">100% Đảm bảo Chính hãng</h5>
+<p class="text-on-surface-variant font-body">Mỗi sản phẩm đều được xách tay từ các nhà thuốc Châu Âu. Không trung gian, không nghi ngại.</p>
+</div>
+<div class="text-center space-y-4">
+<div class="w-16 h-16 bg-primary/10 text-primary rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">package_2</span>
+</div>
+<h5 class="text-xl font-bold font-headline">Tiết kiệm Phí vận chuyển</h5>
+<p class="text-on-surface-variant font-body">Một hộp đồ, một hành trình. Combo giúp giảm thiểu dấu chân carbon và chi phí vận chuyển của bạn.</p>
+</div>
+<div class="text-center space-y-4">
+<div class="w-16 h-16 bg-primary/10 text-primary rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<h5 class="text-xl font-bold font-headline">Tuyển chọn Cho Bạn</h5>
+<p class="text-on-surface-variant font-body">Các sản phẩm được ghép đôi chuyên nghiệp để tăng cường hiệu quả cho nhau. Quy trình dựa trên khoa học.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center pb-6 pt-3 px-4 bg-[#f2f3ae]/90 dark:bg-stone-900/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.04)] z-50 rounded-t-3xl">
+<div class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-[#60622c] dark:hover:text-[#e6e7a3] transition-all duration-300">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest font-semibold mt-1">Cửa hàng</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#60622c] text-[#fcfdb7] rounded-full px-6 py-2 transition-all duration-300 scale-95 active:scale-90">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest font-semibold mt-1">Combo</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-[#60622c] dark:hover:text-[#e6e7a3] transition-all duration-300">
+<span class="material-symbols-outlined">lock</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest font-semibold mt-1">Sưu tập</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-[#60622c] dark:hover:text-[#e6e7a3] transition-all duration-300">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest font-semibold mt-1">Cá nhân</span>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="w-full mt-20 bg-stone-100 dark:bg-stone-950 border-t border-stone-200/20">
+<div class="max-w-7xl mx-auto px-8 py-16 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="font-['Plus_Jakarta_Sans'] font-extrabold text-[#60622c] text-xl tracking-tighter uppercase">SHOP SISTERS</span>
+<p class="font-['Manrope'] text-sm tracking-wide text-stone-500 text-center md:text-left max-w-xs">
+                Tuyển chọn những sản phẩm dược mỹ phẩm Châu Âu tinh túy nhất cho xưởng làm đẹp kỹ thuật số hiện đại.
+            </p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-['Manrope'] text-sm tracking-wide text-stone-500 hover:text-[#60622c] hover:tracking-wider transition-all duration-500" href="#">Đảm bảo Chính hãng</a>
+<a class="font-['Manrope'] text-sm tracking-wide text-stone-500 hover:text-[#60622c] hover:tracking-wider transition-all duration-500 underline decoration-[#775a26] underline-offset-4" href="#">Chính sách Vận chuyển</a>
+<a class="font-['Manrope'] text-sm tracking-wide text-stone-500 hover:text-[#60622c] hover:tracking-wider transition-all duration-500" href="#">Dịch vụ Concierge</a>
+<a class="font-['Manrope'] text-sm tracking-wide text-stone-500 hover:text-[#60622c] hover:tracking-wider transition-all duration-500" href="#">Điều khoản</a>
+</div>
+<div class="text-stone-500 font-['Manrope'] text-xs opacity-60">
+            © 2024 SHOP SISTERS. XƯỞNG LÀM ĐẸP KỸ THUẬT SỐ.
+        </div>
+</div>
+</footer>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const texts = document.querySelectorAll('*');
+      texts.forEach(el => {
+        if (!el.children.length) {
+          const txt = el.textContent.trim();
+          if (["SHOP SISTERS"].includes(txt)) {
+            let target = el;
+            if(el.tagName === 'SPAN' || el.tagName === 'H1') target = el;
+            target.style.cursor = 'pointer';
+            target.addEventListener('click', () => window.location.href = 'index.html');
+          }
+          else if (["Cửa hàng", "Sản phẩm", "Danh mục", "THÊM VÀO GIỎ", "MUA NGÀY", "Mua ngay"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'products.html');
+          }
+          else if (["Combo", "Gói Combo Đặc biệt"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'combo.html');
+          }
+          else if (["Khuyến mãi", "Sale", "Sản phẩm Bán chạy"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'sale.html');
+          }
+          else if (["Livestream", "Trực tiếp"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'livestream.html');
+          }
+          else if (["Liên hệ", "Hỗ trợ", "Trợ giúp"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'contact.html');
+          }
+          else if (txt === "home" || txt === "home_filled") {
+            el.parentElement.style.cursor = 'pointer';
+            el.parentElement.addEventListener('click', () => window.location.href = 'index.html');
+          }
+        }
+      });
+    });
+  </script>  <script src="chatbot.js"></script>
+</body></html>

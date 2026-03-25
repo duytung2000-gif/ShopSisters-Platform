@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-container": "#62674f",
+              "outline": "#79786a",
+              "primary-fixed-dim": "#c9ca89",
+              "secondary-fixed-dim": "#c4c9ac",
+              "on-surface": "#1c1c17",
+              "on-error-container": "#93000a",
+              "on-primary": "#ffffff",
+              "primary": "#60612b",
+              "surface-container": "#f1eee5",
+              "background": "#fcf9f0",
+              "secondary": "#5c6149",
+              "tertiary-container": "#ffecd1",
+              "on-tertiary-fixed": "#251a04",
+              "outline-variant": "#c9c7b7",
+              "on-secondary-fixed": "#191d0b",
+              "inverse-on-surface": "#f4f1e8",
+              "surface-container-high": "#ebe8e0",
+              "on-background": "#1c1c17",
+              "on-surface-variant": "#48473b",
+              "on-primary-container": "#6d6f37",
+              "inverse-surface": "#31312b",
+              "on-primary-fixed-variant": "#484916",
+              "tertiary": "#6d5c3f",
+              "surface-container-lowest": "#ffffff",
+              "surface-dim": "#dddad2",
+              "secondary-fixed": "#e0e5c7",
+              "surface-variant": "#e5e2da",
+              "inverse-primary": "#c9ca89",
+              "error-container": "#ffdad6",
+              "tertiary-fixed-dim": "#dac3a0",
+              "on-tertiary-container": "#7b694b",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#444933",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed": "#f7dfbb",
+              "surface": "#fcf9f0",
+              "primary-fixed": "#e6e7a3",
+              "surface-tint": "#60612b",
+              "surface-container-highest": "#e5e2da",
+              "surface-bright": "#fcf9f0",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed-variant": "#544429",
+              "on-primary-fixed": "#1c1d00",
+              "primary-container": "#f2f3ae",
+              "secondary-container": "#e0e5c7",
+              "on-error": "#ffffff",
+              "surface-container-low": "#f6f3eb"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .glass-nav { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 left-0 w-full z-[100] bg-[#fcf9f0] dark:bg-slate-900 flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-150 hover:opacity-80 transition-opacity text-[#60612b] dark:text-[#f2f3ae]">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-xl font-extrabold tracking-tighter text-[#60612b] dark:text-[#f2f3ae] font-headline">SHOP SISTERS</h1>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-slate-500 dark:text-slate-400 font-['Plus_Jakarta_Sans'] font-bold tracking-tight hover:opacity-80 transition-opacity" href="#">Cửa hàng</a>
+<a class="text-[#60612b] dark:text-[#f2f3ae] font-bold font-['Plus_Jakarta_Sans'] tracking-tight hover:opacity-80 transition-opacity" href="#">Khuyến mãi</a>
+<a class="text-slate-500 dark:text-slate-400 font-['Plus_Jakarta_Sans'] font-bold tracking-tight hover:opacity-80 transition-opacity" href="#">Flash Sale</a>
+<a class="text-slate-500 dark:text-slate-400 font-['Plus_Jakarta_Sans'] font-bold tracking-tight hover:opacity-80 transition-opacity" href="#">Cá nhân</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1 text-[11px] font-bold tracking-widest text-[#60612b] dark:text-[#f2f3ae] font-label border border-outline-variant px-2 py-1 rounded-sm">
+<span class="cursor-pointer opacity-100">VN</span>
+<span class="text-outline-variant">|</span>
+<span class="cursor-pointer opacity-40 hover:opacity-100 transition-opacity">EN</span>
+</div>
+<span class="text-[#60612b] dark:text-[#f2f3ae] font-['Plus_Jakarta_Sans'] font-bold tracking-tight ml-2 hidden sm:inline">GIẢM GIÁ</span>
+</div>
+</header>
+<main class="pt-16 pb-24">
+<!-- Hero Section -->
+<section class="relative px-6 pt-12 pb-20 overflow-hidden">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+<div class="flex-1 z-10 text-left">
+<span class="inline-block px-3 py-1 bg-primary-container text-on-primary-container text-[10px] font-bold tracking-[0.2em] uppercase rounded-full mb-6">Ưu đãi giới hạn</span>
+<h2 class="font-headline text-5xl md:text-7xl font-extrabold text-primary leading-[1.1] tracking-tight mb-6">Khuyến mãi Hè <br/><span class="text-on-surface-variant font-light">Giảm đến 50%</span></h2>
+<p class="text-on-surface-variant max-w-md text-lg leading-relaxed mb-8">Tuyển tập những sản phẩm làm đẹp và chăm sóc sức khỏe thiết yếu cho mùa hè rực rỡ. Hãy chiều chuộng bản thân với lựa chọn tốt nhất từ đội ngũ biên tập của chúng tôi.</p>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-sm font-bold tracking-wide hover:opacity-90 transition-all active:scale-95">MUA NGAY BỘ SƯU TẬP</button>
+</div>
+<div class="flex-1 relative">
+<div class="aspect-[4/5] w-full bg-surface-container-low overflow-hidden rounded-lg shadow-2xl relative rotate-3 hover:rotate-0 transition-transform duration-700">
+<img class="w-full h-full object-cover" data-alt="high-end skincare product arrangement with aesthetic shadows, warm sunlight, soft neutral tones, editorial photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC16j8ZHMyQTsuIlKb-PB-z6S17dX7qqMxeQGF4PZe8H6FfTI3AhzIo5ZZcq5jtcHdGwXF4yC30ZrjD0IQdD0icVuqcpTa7tnrKlNSLgfZCMSeH28FAijLtaYep610sVUuBO0N7RnNpP6qDtT6fKlw7EoR4mDrpaNLzxopQdWGPQlsDUXVc-6K8JzTLVQK1SZ2NtxcoN6XYJj59MGTFlwE_TLc3hNAfi_CMP_vi3oPEdf5Y2TS2RbK2FEZGPMMnRD40MBTpy94-vVi5"/>
+</div>
+<div class="absolute -bottom-8 -left-8 aspect-square w-48 bg-secondary-container p-2 rounded-lg -rotate-6 hidden md:block">
+<img class="w-full h-full object-cover rounded-sm" data-alt="close-up of a high-quality glass bottle of face oil with botanical leaves in soft focus background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk3Xfttp3VogUjqO_Gq6h-FGFiR5jcgYU0axhlSxQaCL0PPAFhnrKdlJPlRddAtZB2z4IcaUMNpec80jb5LelM22XNUPXl43jhQaZ8KXKWvHjTOtqqXKaDlje9ZzPY7WevqkNkqzX2wkDruPXsd1i85UJ0fhrFdvkCItZnQIJ0kkCGu4AEUBSMoq1a773ySNnwIP4VW7FYkuqzhMBEx0VOIzMaleLvronktAcaqoBn-vmZOBSUMcAXgLnsV3W7d2rscAGJUwZVB7Jx"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Flash Deals Section -->
+<section class="bg-surface-container-low py-20 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h3 class="font-headline text-3xl font-bold text-primary tracking-tight">Ưu đãi Chớp nhoáng</h3>
+<p class="text-on-surface-variant font-body">Đừng bỏ lỡ. Kết thúc sau...</p>
+</div>
+<div class="flex gap-2">
+<div class="bg-primary text-on-primary w-10 h-10 flex items-center justify-center font-bold font-headline rounded-sm">02</div>
+<span class="text-primary font-bold self-center">:</span>
+<div class="bg-primary text-on-primary w-10 h-10 flex items-center justify-center font-bold font-headline rounded-sm">48</div>
+<span class="text-primary font-bold self-center">:</span>
+<div class="bg-primary text-on-primary w-10 h-10 flex items-center justify-center font-bold font-headline rounded-sm">12</div>
+</div>
+</div>
+<div class="flex gap-6 overflow-x-auto no-scrollbar pb-8 -mx-6 px-6 snap-x">
+<!-- Product Card 1 -->
+<div class="snap-start min-w-[300px] bg-surface-container-lowest p-5 group">
+<div class="relative aspect-square overflow-hidden mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="modern minimalist beauty serum bottle with clean label, bright lighting, high-contrast aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhveH84uqjmMVmdeq9lQp3Y0U8p5UsBkHkXi0uPlPV19B6sf4qDfLAbrGX0angeRV4aAy67G91rhwTuD2loY-k2C0s6rOr4VEIRj2kDr94119Y6ZjckRUjOoCRFd1dhy90z1yflXtWJIEd9JZUWIYTT1U0sIR_U2FXjX_B4aPomph3RA0pZ5lD598UN1e0tTOJikgEqM31HwhF3osPKYbNlx-GAWCWvowAsZaz4zgAVowI77t5Ozde-paTJ_OODoYGoVVxrLEI6wUR"/>
+<div class="absolute top-2 left-2 bg-error text-on-error text-[10px] font-bold px-2 py-1 tracking-widest uppercase">GIẢM 30%</div>
+</div>
+<h4 class="font-headline font-semibold text-on-surface mb-1">Balea Niacinamide Serum</h4>
+<div class="flex items-center gap-3 mb-4">
+<span class="text-primary font-bold">$12.50</span>
+<span class="text-outline line-through text-sm">$18.00</span>
+</div>
+<button class="w-full border border-outline-variant py-2 font-label text-xs font-bold tracking-widest uppercase hover:bg-primary hover:text-on-primary transition-colors">MUA NHANH</button>
+</div>
+<!-- Product Card 2 -->
+<div class="snap-start min-w-[300px] bg-surface-container-lowest p-5 group">
+<div class="relative aspect-square overflow-hidden mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="aesthetic vitamin bottle on a light wooden table with soft morning shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBkWktRQ_etvyyLYUSd-MY7Rd3nuOxJxoPp_cttsFk6ddvFJmr5S8gIn5CrqqkSbk9f16b3vPrIVCHJJ1VAMBpX4C1JYWm_z982s-ikp5AnInt037GPSnPMpPy-QNr8AQ9G1DZjiibdZJn_ZsVk7_1Eexf2LVsUa4NKFIrklXBYSTYs4-uSCbJIE4mXSj-q8ja3Us9PHE0llDqsrwiPtOC3qh1ALWilwaD0cJwH-kbIcjHVz7SfIEgmsDkAmdZGMF7HyCDxnOdYe4m"/>
+<div class="absolute top-2 left-2 bg-error text-on-error text-[10px] font-bold px-2 py-1 tracking-widest uppercase">GIẢM 20%</div>
+</div>
+<h4 class="font-headline font-semibold text-on-surface mb-1">Doppelherz Omega-3</h4>
+<div class="flex items-center gap-3 mb-4">
+<span class="text-primary font-bold">$24.00</span>
+<span class="text-outline line-through text-sm">$30.00</span>
+</div>
+<button class="w-full border border-outline-variant py-2 font-label text-xs font-bold tracking-widest uppercase hover:bg-primary hover:text-on-primary transition-colors">MUA NHANH</button>
+</div>
+<!-- Product Card 3 -->
+<div class="snap-start min-w-[300px] bg-surface-container-lowest p-5 group">
+<div class="relative aspect-square overflow-hidden mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="luxury candle in frosted glass with natural wax and cotton wick, elegant editorial setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEkF8GePC3xtnBmIhaATbz6QShl0U7JjNWewq1lRYrOQahL4cDGK2su26KGuaFOFMEIxgO6UEOuYJsmu71rs2FE4vxibv7tbTiXkfFK_6o8aVmrU-xhWUpEWVV70zepCUBJj4TcrdqCtIbWiH8mL2zW-_u8ow1r0UxoFHKHALACnOI1WtkXlSaMZRGhwooS4zn8RMdEw3B0TJA-8oFPw5MveJbQ2jHzI_AsTWxjFIpOwGxY8Lp-00A3vOc01EITm0B8pJAR_FT2Nxl"/>
+<div class="absolute top-2 left-2 bg-error text-on-error text-[10px] font-bold px-2 py-1 tracking-widest uppercase">SẮP HẾT HÀNG</div>
+</div>
+<h4 class="font-headline font-semibold text-on-surface mb-1">Nến Thơm Ritual</h4>
+<div class="flex items-center gap-3 mb-4">
+<span class="text-primary font-bold">$35.00</span>
+<span class="text-outline line-through text-sm">$50.00</span>
+</div>
+<button class="w-full border border-outline-variant py-2 font-label text-xs font-bold tracking-widest uppercase hover:bg-primary hover:text-on-primary transition-colors">MUA NHANH</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Sale Categories -->
+<section class="py-24 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<a class="relative aspect-[3/4] overflow-hidden group" href="#">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="minimalist shelf with high-end skincare products in soft beige aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAufT8KpeGw3a505O2MxyAn2fibX2P-zWyMWBoX9Wucc3w3sVZ-SuIczRdGnBMR9MQLV5ZRq-fDPMJ4PcSlRSmwtsT0Cdc-ByjOBVk16i0_KjEuM6EqQKV-ubYemedDJ-1uh5mG24c2dSyweN-CPNKS4g7QbepzyyuSfKWoz_Un4zKcXIUllM-gxInF-qs84i-dnYvmjb1CiAcD5mbSDRGgi35XSb-kciz9e3wNkJ5WbR7zns4LlG9_CMvSly6SmbT4mUra3P7b9RVf"/>
+<div class="absolute inset-0 bg-on-surface/20 group-hover:bg-on-surface/40 transition-colors duration-500"></div>
+<div class="absolute bottom-10 left-10 text-on-primary">
+<h4 class="font-headline text-3xl font-bold mb-2">Chăm sóc da</h4>
+<p class="font-label text-xs tracking-widest uppercase border-b border-primary-container pb-1 inline-block">Khám phá ngay</p>
+</div>
+</a>
+<a class="relative aspect-[3/4] overflow-hidden group" href="#">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="healthy gourmet breakfast bowl with vibrant colors and fresh ingredients" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEL4UWchEs242wKfuPBEOD5XOkHS6TPL_sHHoujZnhT-ViTnWawTsbXbWkXfJ49KhaXFcffuKQuNznWYN2BqAlsqbeWDIKahNKNUv0IQwZxYMigt9YpfHV7kx54xWvYnH99v6dwjz6kLsjf-dIMIMMeEOZLCXTuaIG-j9DugOHFrVYTRb-zc0BSDxk4ML2MwuepkGkoqKECfvEmM5z-2XXB6fGRsccrlSfaVhr6rCGoCp_3kDWBI0picu0trBeqkRgiiLQpW9-U8-n"/>
+<div class="absolute inset-0 bg-on-surface/20 group-hover:bg-on-surface/40 transition-colors duration-500"></div>
+<div class="absolute bottom-10 left-10 text-on-primary">
+<h4 class="font-headline text-3xl font-bold mb-2">Thực phẩm</h4>
+<p class="font-label text-xs tracking-widest uppercase border-b border-primary-container pb-1 inline-block">Khám phá ngay</p>
+</div>
+</a>
+<a class="relative aspect-[3/4] overflow-hidden group" href="#">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="organized desk with premium office supplies, notebooks, and elegant pens" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7prP36EZTguS8DR-_X8jsS_0xCxDJqIuTYP4AoCeYC101yOlYCZicKonQ-WsEY0F-dZnRnrEHSAEKUsFBx8TuO6pPmimmq2Jh-9A4BH78wlTaMRjUTMRNpCi5cc0exITl9r9TQ2pZGMaCV7Y7dyLNt2G3VXkvI_Yvl4RyI42_eOyedogaWX1Xruq0PL9wQ8Y8_PFbyRbxDZ2LzFD8OhlA37m0yPMB3GyvmAtpiXN58h9vKQ9QUEwvIuNTLKlji4Uvf4o6ys7-ZSZK"/>
+<div class="absolute inset-0 bg-on-surface/20 group-hover:bg-on-surface/40 transition-colors duration-500"></div>
+<div class="absolute bottom-10 left-10 text-on-primary">
+<h4 class="font-headline text-3xl font-bold mb-2">Văn phòng</h4>
+<p class="font-label text-xs tracking-widest uppercase border-b border-primary-container pb-1 inline-block">Khám phá ngay</p>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- Clearance Grid -->
+<section class="py-20 px-6 bg-surface-container">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-16 gap-4">
+<h3 class="font-headline text-4xl font-extrabold text-primary">Thanh lý <span class="text-on-surface-variant/40">Đợt cuối</span></h3>
+<div class="flex gap-4">
+<button class="bg-primary-container text-on-primary-container font-label text-[10px] font-bold px-4 py-2 rounded-full uppercase tracking-widest">Tất cả</button>
+<button class="bg-surface-container-high text-on-surface-variant font-label text-[10px] font-bold px-4 py-2 rounded-full uppercase tracking-widest">Dưới $25</button>
+<button class="bg-surface-container-high text-on-surface-variant font-label text-[10px] font-bold px-4 py-2 rounded-full uppercase tracking-widest">Size cuối</button>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-12">
+<!-- Clearance Item 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-lowest mb-4 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="luxury neutral tone clothing hanging on a rack with soft sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_xlktpbciCw7Yk-hhOCr--bo_9qFMPUgO1xc1vUPW3KQEFGwV1W5F_Se-5PQpnxTnrK-x9Xgbp_9DdNiECxhuOSr5HeaJOgVO0OjtF9XbNwvxwqL0xLAXEItl5m8t8c0tEka-_Wz5RkSlWYOnDcs0SpA5x28eibSZJZhu7HGK4XSLIortRLHdAMe9puRH67G4ASWqnbxXG6FmXCPNPJUbiTKRaSbZDeKHZKcbbquYdg1450-I7BeyHbaFDlkqR6fNF07GHv2EVDgL"/>
+<div class="absolute bottom-0 left-0 w-full p-4 translate-y-full group-hover:translate-y-0 transition-transform bg-primary/90 text-on-primary text-center font-bold text-xs uppercase">THÊM VÀO GIỎ</div>
+</div>
+<p class="font-label text-[10px] text-outline uppercase tracking-widest mb-1">Lựa chọn của Sister</p>
+<h5 class="font-headline font-semibold text-on-surface mb-2">Khăn quàng Linen</h5>
+<div class="flex gap-3">
+<span class="text-error font-bold">$19.99</span>
+<span class="text-outline line-through text-sm">$45.00</span>
+</div>
+</div>
+<!-- Clearance Item 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-lowest mb-4 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="luxury hand cream tube on a marble surface with soft pastel lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlGG44HNa2lEAcoxK4hMuBb658b6PDqwDYFZ0MrXU_RQ_4cMGVuxGzD68DVgOhO7PEGC0ZgbXlKC5KQ5YsA9McKTG6LidHYtmhA_V-mLVarRN8CzqUYxNAnY1zSDMNRpSexlso9k7ubX5E5Kzf572fbVgvBqSAVgS-s9GwNHrTphuxp2lpTpgHi7mDYSkK6acwjBzR-sq5-91w_wEvTIRZdojXbpHwlgvKfedJRwNk7UVy-xqlx23DjPRw_vJo1TNbnlnze7bNg_6U"/>
+<div class="absolute bottom-0 left-0 w-full p-4 translate-y-full group-hover:translate-y-0 transition-transform bg-primary/90 text-on-primary text-center font-bold text-xs uppercase">THÊM VÀO GIỎ</div>
+</div>
+<p class="font-label text-[10px] text-outline uppercase tracking-widest mb-1">Sức khỏe</p>
+<h5 class="font-headline font-semibold text-on-surface mb-2">Kem dưỡng tay Thảo mộc</h5>
+<div class="flex gap-3">
+<span class="text-error font-bold">$9.50</span>
+<span class="text-outline line-through text-sm">$22.00</span>
+</div>
+</div>
+<!-- Clearance Item 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-lowest mb-4 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="organic granola in a clear bag with aesthetic labeling, warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAjigVAEH-8CnUktmTfSyf23RdQgOYaTB1PWckSMrM5e0XzIlTMRA33bl9E86-7C7XJXtOF6EyoTgjwK64HiHyTNA0NnYC11sCjxlmsUUqicqpmzkuJvAY90QLdwFPBJA7LOEChPcHYeEQKHxjWyGPnXJwqzcFeiciGan7NG22Q_OXWTenNsdy34HBRQxv4dZrJRaovKv9O33rHi8IXIuSb6ohE0z072CFqOHwfabhQ3p9zvmP0-MDy1TIumO8pZvLaxWzKQ3dX1qZ"/>
+<div class="absolute bottom-0 left-0 w-full p-4 translate-y-full group-hover:translate-y-0 transition-transform bg-primary/90 text-on-primary text-center font-bold text-xs uppercase">THÊM VÀO GIỎ</div>
+</div>
+<p class="font-label text-[10px] text-outline uppercase tracking-widest mb-1">Thực phẩm khô</p>
+<h5 class="font-headline font-semibold text-on-surface mb-2">Ngũ cốc mật ong</h5>
+<div class="flex gap-3">
+<span class="text-error font-bold">$6.00</span>
+<span class="text-outline line-through text-sm">$15.00</span>
+</div>
+</div>
+<!-- Clearance Item 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-lowest mb-4 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="premium notebook with silk ribbon bookmark on a clean neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAP9dQjRlxI1vP2J0s3xK8V6IlJR6Qk0ljgj9OemVzU3uWpFK4HtRTz1cg8NzlHvlRxTB0vMowHBXo1Tp-WyN1WBPXIWCtEnMySr8uYLRK8Dy0CCWnXBmlxO_ab5ZyoLhfpeP65W6b4ENonBKyu5HhJW-UT4p3MDNtLx4ERWyvx7IwSnROF4aLNWBiPg7UdUstcdtbJ1gTMiA3h_sbw9WnFnaJJvygJbGayHP0N9yxwWijmv_qHRTZsHQfGCYALu6TpjYzkFGoIfeTs"/>
+<div class="absolute bottom-0 left-0 w-full p-4 translate-y-full group-hover:translate-y-0 transition-transform bg-primary/90 text-on-primary text-center font-bold text-xs uppercase">THÊM VÀO GIỎ</div>
+</div>
+<p class="font-label text-[10px] text-outline uppercase tracking-widest mb-1">Văn phòng phẩm</p>
+<h5 class="font-headline font-semibold text-on-surface mb-2">Sổ tay lụa A5</h5>
+<div class="flex gap-3">
+<span class="text-error font-bold">$12.00</span>
+<span class="text-outline line-through text-sm">$28.00</span>
+</div>
+</div>
+</div>
+<div class="mt-20 text-center">
+<button class="bg-transparent border border-primary text-primary px-12 py-4 font-bold tracking-widest uppercase hover:bg-primary hover:text-on-primary transition-all">Xem thêm ưu đãi</button>
+</div>
+</div>
+</section>
+<!-- Newsletter / Trust -->
+<section class="py-24 px-6 bg-surface">
+<div class="max-w-3xl mx-auto text-center">
+<span class="material-symbols-outlined text-4xl text-primary mb-6">loyalty</span>
+<h3 class="font-headline text-3xl font-bold text-on-surface mb-4">Đặc quyền Thành viên</h3>
+<p class="text-on-surface-variant mb-10 leading-relaxed">Đăng ký nhận tin để được ưu tiên trải nghiệm bộ sưu tập mới, tham gia các đợt flash sale dành riêng cho thành viên và nhận mẹo làm đẹp từ những người sáng lập.</p>
+<form class="flex flex-col md:flex-row gap-4">
+<input class="flex-1 bg-surface-container-highest border-none px-6 py-4 focus:ring-2 focus:ring-primary/40 rounded-sm font-body" placeholder="Địa chỉ email của bạn" type="email"/>
+<button class="bg-primary text-on-primary px-10 py-4 font-bold tracking-widest uppercase rounded-sm" type="submit">THAM GIA NGAY</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-[#f6f3eb] dark:bg-slate-950 block w-full">
+<div class="flex flex-col md:flex-row justify-between items-start w-full px-8 py-12 gap-8">
+<div class="max-w-xs">
+<h4 class="text-lg font-bold text-[#60612b] dark:text-[#f2f3ae] mb-4">SHOP SISTERS</h4>
+<p class="font-['Manrope'] text-sm leading-relaxed text-slate-600 dark:text-slate-400">Tuyển chọn những sản phẩm làm đẹp và phong cách sống đáng tin cậy nhất dành cho phụ nữ hiện đại.</p>
+</div>
+<div class="flex flex-wrap gap-x-12 gap-y-6">
+<div class="flex flex-col gap-2">
+<span class="font-bold text-[#60612b] dark:text-[#f2f3ae] text-sm uppercase tracking-widest">Mua sắm</span>
+<a class="font-['Manrope'] text-sm text-slate-600 dark:text-slate-400 hover:text-[#60612b] dark:hover:text-white transition-colors" href="#">Độ xác thực</a>
+<a class="font-['Manrope'] text-sm text-[#60612b] dark:text-[#f2f3ae] underline decoration-[#f2f3ae]" href="#">Khuyến mãi</a>
+<a class="font-['Manrope'] text-sm text-slate-600 dark:text-slate-400 hover:text-[#60612b] dark:hover:text-white transition-colors" href="#">Vận chuyển hàng không</a>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-bold text-[#60612b] dark:text-[#f2f3ae] text-sm uppercase tracking-widest">Khách hàng</span>
+<a class="font-['Manrope'] text-sm text-slate-600 dark:text-slate-400 hover:text-[#60612b] dark:hover:text-white transition-colors" href="#">Giao hàng</a>
+<a class="font-['Manrope'] text-sm text-slate-600 dark:text-slate-400 hover:text-[#60612b] dark:hover:text-white transition-colors" href="#">Đổi trả</a>
+<a class="font-['Manrope'] text-sm text-slate-600 dark:text-slate-400 hover:text-[#60612b] dark:hover:text-white transition-colors" href="#">Chính sách bảo mật</a>
+</div>
+</div>
+</div>
+<div class="px-8 pb-12 text-center md:text-left">
+<p class="font-['Manrope'] text-[10px] text-slate-500 uppercase tracking-widest">© 2024 SHOP SISTERS. BẢN QUYỀN ĐÃ ĐƯỢC BẢO LƯU.</p>
+</div>
+</footer>
+<!-- BottomNavBar Shell (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe pt-2 bg-[#fcf9f0]/80 dark:bg-slate-900/80 backdrop-blur-md shadow-[0_-4px_32px_rgba(28,28,23,0.04)] border-t border-[#f2f3ae]/20">
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-1 hover:bg-[#f6f3eb] dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">storefront</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Cửa hàng</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#f2f3ae] dark:bg-[#60612b] text-[#60612b] dark:text-[#f2f3ae] rounded-xl px-4 py-1 active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">local_offer</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Ưu đãi</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-1 hover:bg-[#f6f3eb] dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">bolt</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Flash</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-1 hover:bg-[#f6f3eb] dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Cá nhân</span>
+</a>
+</nav>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const texts = document.querySelectorAll('*');
+      texts.forEach(el => {
+        if (!el.children.length) {
+          const txt = el.textContent.trim();
+          if (["SHOP SISTERS"].includes(txt)) {
+            let target = el;
+            if(el.tagName === 'SPAN' || el.tagName === 'H1') target = el;
+            target.style.cursor = 'pointer';
+            target.addEventListener('click', () => window.location.href = 'index.html');
+          }
+          else if (["Cửa hàng", "Sản phẩm", "Danh mục", "THÊM VÀO GIỎ", "MUA NGÀY", "Mua ngay"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'products.html');
+          }
+          else if (["Combo", "Gói Combo Đặc biệt"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'combo.html');
+          }
+          else if (["Khuyến mãi", "Sale", "Sản phẩm Bán chạy"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'sale.html');
+          }
+          else if (["Livestream", "Trực tiếp"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'livestream.html');
+          }
+          else if (["Liên hệ", "Hỗ trợ", "Trợ giúp"].includes(txt)) {
+            el.style.cursor = 'pointer';
+            el.addEventListener('click', () => window.location.href = 'contact.html');
+          }
+          else if (txt === "home" || txt === "home_filled") {
+            el.parentElement.style.cursor = 'pointer';
+            el.parentElement.addEventListener('click', () => window.location.href = 'index.html');
+          }
+        }
+      });
+    });
+  </script>  <script src="chatbot.js"></script>
+</body></html>
